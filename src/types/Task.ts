@@ -1,0 +1,13 @@
+export type Priority = 'Low' | 'Medium' | 'High';
+
+export type TaskStatus = 'Pending' | 'In Progress' | 'Completed';
+
+export interface Task {
+    id: number;
+    title: string;
+    description: string;
+    dueDate: string;
+    priority: Priority;
+    status: TaskStatus;
+    category: string;
+}
