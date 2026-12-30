@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "title": "Complete coursework",
+        "description": "Finish React coursework",
+        "dueDate": "2027-01-05",
+        "priority": "High",
+        "status": "In Progress",
+        "category": "Study"
+    },
+    {
+        "id": 2,
+        "title": "Buy groceries",
+        "description": "Buy vegetables and milk",
+        "dueDate": "2026-12-30",
+        "priority": "Medium",
+        "status": "Pending",
+        "category": "Personal"
+    },
+    {
+        "id": 3,
+        "title": "Read a book",
+        "description": "Read twenty pages",
+        "dueDate": "2027-01-02",
+        "priority": "Low",
+        "status": "Completed",
+        "category": "Personal"
+    },
+    {
+        "id": 4,
+        "title": "Prepare presentation",
+        "description": "Create presentation slides",
+        "dueDate": "2027-01-04",
+        "priority": "High",
+        "status": "Pending",
+        "category": "Study"
+    },
+    {
+        "id": 5,
+        "title": "Morning exercise",
+        "description": "Exercise for thirty minutes",
+        "dueDate": "2026-12-30",
+        "priority": "Medium",
+        "status": "Completed",
+        "category": "Health"
+    },
+    {
+        "id": 6,
+        "title": "Review lecture notes",
+        "description": "Revise TypeScript concepts",
+        "dueDate": "2027-01-03",
+        "priority": "High",
+        "status": "In Progress",
+        "category": "Study"
+    },
+    {
+        "id": 7,
+        "title": "Clean bedroom",
+        "description": "Organise desk and wardrobe",
+        "dueDate": "2026-12-31",
+        "priority": "Low",
+        "status": "Pending",
+        "category": "Personal"
+    },
+    {
+        "id": 8,
+        "title": "Reply to emails",
+        "description": "Respond to unread emails",
+        "dueDate": "2026-12-30",
+        "priority": "Medium",
+        "status": "Completed",
+        "category": "Work"
+    },
+    {
+        "id": 9,
+        "title": "Update CV",
+        "description": "Add recent university projects",
+        "dueDate": "2027-01-06",
+        "priority": "Medium",
+        "status": "Pending",
+        "category": "Career"
+    },
+    {
+        "id": 10,
+        "title": "Plan weekly schedule",
+        "description": "Organise upcoming activities",
+        "dueDate": "2027-01-03",
+        "priority": "Low",
+        "status": "Pending",
+        "category": "Personal"
+    }
+]
