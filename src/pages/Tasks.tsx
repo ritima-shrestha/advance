@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { useTaskStore } from '../store/taskStore';
+import TaskCard from '../components/TaskCard';
 
 export default function Tasks() {
     const { tasks, loading, error, loadTasks } = useTaskStore();
@@ -26,14 +27,7 @@ export default function Tasks() {
             ) : (
                 <div className="task-list">
                     {tasks.map(task => (
-                        <article key={task.id} className="task-card">
-                            <h2>{task.title}</h2>
-                            <p>{task.description}</p>
-                            <p>Category: {task.category}</p>
-                            <p>Due Date: {task.dueDate}</p>
-                            <p>Priority: {task.priority}</p>
-                            <p>Status: {task.status}</p>
-                        </article>
+                        <TaskCard key={task.id} task={task} />
                     ))}
                 </div>
             )}
