@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import type { Task } from '../types/Task';
 
 interface TaskCardProps {
@@ -13,6 +14,10 @@ export default function TaskCard({ task }: TaskCardProps) {
             <p>Due Date: {task.dueDate}</p>
             <p>Priority: {task.priority}</p>
             <p>Status: {task.status}</p>
+
+            <Link to={`/tasks/${task.id}`}>
+                View Details
+            </Link>
         </article>
     );
 }
